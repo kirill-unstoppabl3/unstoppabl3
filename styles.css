@@ -392,7 +392,4 @@ h2{font-family:var(--font-display);font-weight:800;font-size:clamp(28px,3.8vw,50
 .logo em{font-style:normal;color:var(--green);text-shadow:0 0 14px rgba(34,240,138,.7)}
 .logo small{letter-spacing:.2em;font-size:8px;margin-top:3px}
 .hero h1 .glow{font-size:.9em}
-.pillars{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.pillars span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--line-strong);background:rgba(34,240,138,.06);font-size:14px}
-.pillars b{font-weight:800;letter-spacing:.02em}
-@media (max-width:600px){.pillars{gap:8px}.pillars span{padding:7px 11px;font-size:13px}.logo small{display:none}}
+@media (max-width:600px){.logo small{display:none}}
