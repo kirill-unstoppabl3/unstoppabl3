@@ -38,7 +38,7 @@ function detectLang() {
 function buildRibbons() {
   const words = t("ribbon.a");
   const a = [...words, ...words, ...words].map(w => `<span>${w}</span>`).join("");
-  const b = Array(12).fill("<span>K Trading Room</span>").join("");
+  const b = Array(12).fill("<span>UNSTOPPABL3</span>").join("");
   $('[data-ribbon="a"]').innerHTML = a + a;
   $('[data-ribbon="b"]').innerHTML = b + b;
 }

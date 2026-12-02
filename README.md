@@ -1,6 +1,6 @@
-# K Trading Room — сайт
+# UNSTOPPABL3 — сайт
 
-Статический сайт сообщества K Trading Room (RU / UA / EN).
+Статический сайт сообщества UNSTOPPABL3 (RU / UA / EN).
 
 - Тексты на трёх языках: `i18n.js`
 - Ссылка на Telegram-бота: `CONFIG.botUrl` в начале `script.js`
